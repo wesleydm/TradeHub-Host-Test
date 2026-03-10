@@ -1,0 +1,63 @@
+// All 36 Nigerian States + FCT
+export const nigerianStates = [
+  'All Nigeria',
+  'Abia',
+  'Adamawa',
+  'Akwa Ibom',
+  'Anambra',
+  'Bauchi',
+  'Bayelsa',
+  'Benue',
+  'Borno',
+  'Cross River',
+  'Delta',
+  'Ebonyi',
+  'Edo',
+  'Ekiti',
+  'Enugu',
+  'Gombe',
+  'Imo',
+  'Jigawa',
+  'Kaduna',
+  'Kano',
+  'Katsina',
+  'Kebbi',
+  'Kogi',
+  'Kwara',
+  'Lagos',
+  'Nasarawa',
+  'Niger',
+  'Ogun',
+  'Ondo',
+  'Osun',
+  'Oyo',
+  'Plateau',
+  'Rivers',
+  'Sokoto',
+  'Taraba',
+  'Yobe',
+  'Zamfara',
+  'FCT Abuja',
+];
+
+// Contact Details
+export const CONTACT = {
+  email: '1wesleydm@gmail.com',
+  supportEmail: 'support@tradehub.ng',
+  phone: '09018214632',
+  phoneLink: 'tel:+2349018214632',
+  whatsapp: 'https://wa.me/2349018214632',
+  whatsappWithMessage: 'https://wa.me/2349018214632?text=Hello%20TradeHub%2C%20I%20need%20help',
+  opayAccount: '9018214632',
+  domain: 'tradehub.ng',
+  companyName: 'TradeHub Nigeria',
+};
+
+// Social Media Links
+export const SOCIAL_LINKS = {
+  facebook: 'https://facebook.com/tradehubng',
+  twitter: 'https://twitter.com/tradehubng',
+  instagram: 'https://instagram.com/tradehubng',
+  linkedin: 'https://linkedin.com/company/tradehubng',
+  youtube: 'https://youtube.com/@tradehubng',
+};

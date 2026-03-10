@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 43 33% 96%;
+    --foreground: 0 0% 7%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 7%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 7%;
+    --primary: 0 0% 7%;
+    --primary-foreground: 43 33% 96%;
+    --secondary: 43 20% 92%;
+    --secondary-foreground: 0 0% 7%;
+    --muted: 43 20% 92%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 43 50% 54%;
+    --accent-foreground: 0 0% 7%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 43 20% 88%;
+    --input: 43 20% 88%;
+    --ring: 43 50% 54%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 0% 7%;
+    --sidebar-foreground: 43 33% 96%;
+    --sidebar-primary: 43 50% 54%;
+    --sidebar-primary-foreground: 0 0% 7%;
+    --sidebar-accent: 0 0% 15%;
+    --sidebar-accent-foreground: 43 33% 96%;
+    --sidebar-border: 0 0% 15%;
+    --sidebar-ring: 43 50% 54%;
+    
+    /* TradeHub Custom Colors */
+    --th-obsidian: #111111;
+    --th-gold: #C9A84C;
+    --th-cream: #F8F5EE;
+    --th-warm-gray: #6B6B6B;
+    --th-light-gray: #E8E5DE;
+  }
+
+  .dark {
+    --background: 0 0% 7%;
+    --foreground: 43 33% 96%;
+    --card: 0 0% 10%;
+    --card-foreground: 43 33% 96%;
+    --popover: 0 0% 10%;
+    --popover-foreground: 43 33% 96%;
+    --primary: 43 50% 54%;
+    --primary-foreground: 0 0% 7%;
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 43 33% 96%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 43 50% 54%;
+    --accent-foreground: 0 0% 7%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 43 50% 54%;
+    --sidebar-background: 0 0% 5%;
+    --sidebar-foreground: 43 33% 96%;
+    --sidebar-primary: 43 50% 54%;
+    --sidebar-primary-foreground: 0 0% 7%;
+    --sidebar-accent: 0 0% 15%;
+    --sidebar-accent-foreground: 43 33% 96%;
+    --sidebar-border: 0 0% 15%;
+    --sidebar-ring: 43 50% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass {
+    @apply bg-white/80 backdrop-blur-xl border border-white/20;
+  }
+  
+  .glass-dark {
+    @apply bg-black/40 backdrop-blur-xl border border-white/10;
+  }
+  
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-[#C9A84C] to-[#E8D5A3];
+  }
+  
+  .hover-lift {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+  
+  .btn-primary {
+    @apply bg-[#111111] text-[#F8F5EE] px-6 py-3 rounded-xl font-medium 
+           transition-all duration-300 hover:bg-[#C9A84C] hover:text-[#111111]
+           active:scale-95;
+  }
+  
+  .btn-accent {
+    @apply bg-[#C9A84C] text-[#111111] px-6 py-3 rounded-xl font-medium 
+           transition-all duration-300 hover:bg-[#B8983F] hover:shadow-lg
+           active:scale-95;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-[#111111] text-[#111111] px-6 py-3 rounded-xl font-medium 
+           transition-all duration-300 hover:bg-[#111111] hover:text-[#F8F5EE]
+           active:scale-95;
+  }
+  
+  .card-premium {
+    @apply bg-white rounded-2xl shadow-sm border border-[#E8E5DE] 
+           transition-all duration-300 hover:shadow-xl hover:border-[#C9A84C]/30;
+  }
+  
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-20;
+  }
+  
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out forwards;
+  }
+  
+  .animate-scale-in {
+    animation: scaleIn 0.4s ease-out forwards;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F8F5EE;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C9A84C;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8983F;
+}
+
+/* Selection color */
+::selection {
+  background: #C9A84C;
+  color: #111111;
+}
+
+/* WhatsApp Floating Button Pulse */
+@keyframes whatsapp-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+  50% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+}
+
+/* Line clamp utilities */
+.line-clamp-1 { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; }
+.line-clamp-2 { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+
+/* Gold accent button */
+.btn-accent {
+  @apply bg-gold text-obsidian font-semibold hover:bg-gold/90 transition-colors;
+}
+
+/* Obsidian button */
+.btn-outline {
+  @apply border border-obsidian text-obsidian hover:bg-obsidian hover:text-cream transition-colors;
+}
+
+/* Shadow utilities */
+.shadow-premium { box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
+.shadow-premium-lg { box-shadow: 0 8px 40px rgba(0,0,0,0.14); }
